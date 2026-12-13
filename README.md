@@ -13,6 +13,12 @@
 >
 > **Technology (mandatory): IBM Cloud Lite services / IBM Granite.**
 
+## ▶ Live demo
+
+**https://sakshi312005.github.io/recipe-preparation-agent/**
+
+The public demo runs retrieval, allergy/diet filtering and substitutions in the browser. The full backend in this repo calls IBM Granite on watsonx.ai (keys are never placed in a public page).
+
 ## How it maps to the problem statement
 
 | Requirement | Implementation |
