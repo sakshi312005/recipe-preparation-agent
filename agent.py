@@ -122,8 +122,8 @@ def retrieve(ingredients, diet="any", allergies=None, max_time=None, cuisine="an
 
 # ---- Generation (RAG step 3): IBM Granite via watsonx.ai ----
 def granite_configured():
-    return all(os.getenv(k) for k in
-               ("IBM_API_KEY", "WATSONX_PROJECT_ID", "WATSONX_URL"))
+    return bool(os.getenv("IBM_API_KEY") and os.getenv("WATSONX_URL")
+                and (os.getenv("WATSONX_SPACE_ID") or os.getenv("WATSONX_PROJECT_ID")))
 
 def _ibm_token(api_key):
     req = urllib.request.Request(
@@ -145,7 +145,9 @@ def granite_adapt(recipe, ingredients, diet, servings):
         f"User ingredients: {', '.join(ingredients)}\nDiet: {diet}\n"
         f"Servings: {servings}\nRetrieved recipe: {json.dumps(recipe)}\nAdapted recipe:")
     body = json.dumps({
-        "model_id": model, "project_id": os.environ["WATSONX_PROJECT_ID"],
+        "model_id": model,
+        **({"space_id": os.environ["WATSONX_SPACE_ID"]} if os.getenv("WATSONX_SPACE_ID")
+           else {"project_id": os.environ["WATSONX_PROJECT_ID"]}),
         "input": prompt,
         "parameters": {"decoding_method": "greedy", "max_new_tokens": 700,
                        "temperature": 0.2}}).encode()
