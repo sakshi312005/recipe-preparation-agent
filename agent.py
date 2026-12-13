@@ -153,8 +153,12 @@ def granite_adapt(recipe, ingredients, diet, servings):
         os.environ["WATSONX_URL"].rstrip("/") + "/ml/v1/text/generation?version=2024-05-31",
         data=body, headers={"Content-Type": "application/json",
                             "Authorization": f"Bearer {token}"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.load(resp)["results"][0]["generated_text"].strip()
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            return json.load(resp)["results"][0]["generated_text"].strip()
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode(errors="ignore")[:600]
+        raise RuntimeError(f"watsonx HTTP {e.code}: {detail}") from e
 
 def run_agent(ingredients, diet="any", allergies=None, max_time=None,
               cuisine="any", servings=2):
