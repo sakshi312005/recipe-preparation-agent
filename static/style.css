@@ -1,15 +1,15 @@
-*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:linear-gradient(180deg,#f6efff,#ffeef6);color:#3b2a4a}
-header{background:linear-gradient(120deg,#b388ff,#f48fb1);color:#fff;padding:28px 20px;text-align:center}
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:linear-gradient(180deg,#f7f3e8,#eef3e6);color:#1e2b22}
+header{background:linear-gradient(120deg,#0b3d2e,#14532d);color:#f5e6b8;border-bottom:4px solid #d4af37;padding:28px 20px;text-align:center}
 header h1{margin:0 0 6px}.sub{opacity:.9}
 main{max-width:860px;margin:24px auto;padding:0 16px 48px}
-form{background:#fff;border:1px solid #e3c8f5;border-radius:14px;padding:20px;box-shadow:0 8px 24px rgba(155,109,214,.15);display:grid;gap:14px}
+form{background:#fff;border:1px solid #d9c98a;border-radius:14px;padding:20px;box-shadow:0 8px 24px rgba(11,61,46,.18);display:grid;gap:14px}
 label{display:grid;gap:6px;font-weight:600;font-size:14px}
-textarea,input,select{padding:10px;border:1px solid #d9b8ef;border-radius:8px;font:inherit;font-weight:400}
+textarea,input,select{padding:10px;border:1px solid #b7a86b;border-radius:8px;font:inherit;font-weight:400}
 .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-button{background:linear-gradient(120deg,#9b6dd6,#ec7fae);color:#fff;border:0;padding:13px;border-radius:9px;font-size:16px;cursor:pointer}
-button:hover{background:linear-gradient(120deg,#8557c2,#e0669b)}.mode{margin:0;color:#7a6a8a;font-size:13px}
-.card{background:#fffafd;border:1px solid #efd9f7;border-radius:14px;padding:20px;margin-top:18px;box-shadow:0 8px 24px rgba(236,127,174,.15)}
-.card h2{margin:0 0 4px}.meta{color:#7a6a8a;margin:0 0 12px}
+button{background:linear-gradient(120deg,#0b3d2e,#1a6b4a);color:#f5e6b8;border:0;padding:13px;border-radius:9px;font-size:16px;cursor:pointer}
+button:hover{background:linear-gradient(120deg,#14532d,#22855c)}.mode{margin:0;color:#5f6f63;font-size:13px}
+.card{background:#fffdf5;border:1px solid #e2d5a3;border-radius:14px;padding:20px;margin-top:18px;box-shadow:0 8px 24px rgba(212,175,55,.25)}
+.card h2{margin:0 0 4px}.meta{color:#5f6f63;margin:0 0 12px}
 .badge{display:inline-block;background:#e8f5e9;color:#1b5e20;border-radius:99px;padding:3px 10px;font-size:13px;font-weight:700}
-.missing{color:#c2185b}.tip{background:#fce4f3;padding:10px 12px;border-radius:8px}
-.granite{white-space:pre-wrap;background:#f1e7ff;border:1px solid #d3b8f2;border-radius:14px;padding:20px;margin-top:18px;box-shadow:0 8px 24px rgba(236,127,174,.15)}
+.missing{color:#9a3412}.tip{background:#fbf0c9;padding:10px 12px;border-radius:8px}
+.granite{white-space:pre-wrap;background:#eaf3ec;border:1px solid #b9d2be;border-radius:14px;padding:20px;margin-top:18px;box-shadow:0 8px 24px rgba(212,175,55,.25)}
