@@ -1,0 +1,18 @@
+name: Test IBM Granite connection
+on:
+  workflow_dispatch:
+jobs:
+  granite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Call IBM Granite via watsonx.ai
+        env:
+          IBM_API_KEY: ${{ secrets.IBM_API_KEY }}
+          WATSONX_PROJECT_ID: ${{ secrets.WATSONX_PROJECT_ID }}
+          WATSONX_URL: ${{ vars.WATSONX_URL }}
+          GRANITE_MODEL: ${{ vars.GRANITE_MODEL }}
+        run: python3 scripts/test_granite.py
