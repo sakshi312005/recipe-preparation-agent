@@ -15,4 +15,5 @@ jobs:
           WATSONX_PROJECT_ID: ${{ secrets.WATSONX_PROJECT_ID }}
           WATSONX_URL: ${{ vars.WATSONX_URL }}
           GRANITE_MODEL: ${{ vars.GRANITE_MODEL }}
+          WATSONX_SPACE_ID: ${{ vars.WATSONX_SPACE_ID }}
         run: python3 scripts/test_granite.py
