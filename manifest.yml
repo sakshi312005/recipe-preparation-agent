@@ -5,6 +5,6 @@ applications:
     instances: 1
     command: python3 app.py
     env:
-      GRANITE_MODEL: ibm/granite-3-8b-instruct
+      GRANITE_MODEL: ibm/granite-4-h-small
       # Set IBM_API_KEY, WATSONX_PROJECT_ID, WATSONX_URL as app env vars
       # in IBM Cloud console — never commit real keys.

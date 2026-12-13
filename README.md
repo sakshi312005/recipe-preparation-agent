@@ -65,7 +65,7 @@ No dependencies — Python 3.10+ standard library only.
 3. Set environment variables (see `.env.example`):
    `IBM_API_KEY`, `WATSONX_PROJECT_ID`, `WATSONX_URL`
    (e.g. `https://us-south.ml.cloud.ibm.com`), optionally `GRANITE_MODEL`
-   (default `ibm/granite-3-8b-instruct` — confirm the model available in
+   (default `ibm/granite-4-h-small` — confirm the model available in
    your region/project).
 4. Restart: `python3 app.py` — the UI and `/api/health` now show
    `ibm-granite-watsonx`.

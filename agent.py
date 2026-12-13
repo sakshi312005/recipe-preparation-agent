@@ -136,7 +136,7 @@ def _ibm_token(api_key):
 def granite_adapt(recipe, ingredients, diet, servings):
     """Call IBM Granite on watsonx.ai. Raises on any failure; caller falls back."""
     token = _ibm_token(os.environ["IBM_API_KEY"])
-    model = os.getenv("GRANITE_MODEL", "ibm/granite-3-8b-instruct")
+    model = os.getenv("GRANITE_MODEL") or "ibm/granite-4-h-small"
     prompt = (
         "You are a Recipe Preparation Agent. Adapt the retrieved recipe using "
         "ONLY the ingredients the user has. Give substitutions for missing "
