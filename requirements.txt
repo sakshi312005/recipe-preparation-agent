@@ -1,0 +1,2 @@
+# No third-party dependencies: Python 3.10+ standard library only.
+# IBM Granite is called over the watsonx.ai REST API (urllib).

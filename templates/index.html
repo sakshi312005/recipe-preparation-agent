@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipe Preparation Agent — PS 16</title>
+<link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header>
+  <h1>🍳 Recipe Preparation Agent</h1>
+  <p>Problem Statement No. 16 · IBM SkillsBuild AICTE-2026 · RAG + IBM Granite (IBM Cloud Lite)</p>
+  <p class="sub">Cook with only what you have. Less waste, less time, no extra shopping.</p>
+</header>
+<main>
+  <form id="form">
+    <label>Ingredients you have (comma separated)
+      <textarea id="ingredients" rows="2" placeholder="potato, cauliflower, onion, tomato">potato, cauliflower, onion, tomato</textarea></label>
+    <div class="row">
+      <label>Diet <select id="diet">
+        <option value="any">Any</option><option value="vegetarian">Vegetarian</option>
+        <option value="vegan">Vegan</option><option value="gluten-free">Gluten-free</option>
+      </select></label>
+      <label>Cuisine <select id="cuisine">
+        <option value="any">Any</option><option>Indian</option>
+        <option>Italian</option><option>Asian</option><option>Continental</option>
+      </select></label>
+      <label>Max time (min) <input id="max_time" type="number" min="5" placeholder="30"></label>
+      <label>Servings <input id="servings" type="number" min="1" value="2"></label>
+    </div>
+    <label>Allergies to avoid <input id="allergies" placeholder="peanut, milk"></label>
+    <button type="submit">Find recipes I can cook</button>
+    <p id="mode" class="mode"></p>
+  </form>
+  <section id="results"></section>
+</main>
+<script src="/static/app.js"></script>
+</body></html>

@@ -1,0 +1,10 @@
+# IBM Cloud Foundry (Lite) deployment manifest
+applications:
+  - name: recipe-preparation-agent
+    memory: 256M
+    instances: 1
+    command: python3 app.py
+    env:
+      GRANITE_MODEL: ibm/granite-3-8b-instruct
+      # Set IBM_API_KEY, WATSONX_PROJECT_ID, WATSONX_URL as app env vars
+      # in IBM Cloud console — never commit real keys.
