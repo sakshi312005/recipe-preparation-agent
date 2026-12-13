@@ -141,7 +141,7 @@ def granite_adapt(recipe, ingredients, diet, servings):
         "You are a Recipe Preparation Agent. Adapt the retrieved recipe using "
         "ONLY the ingredients the user has. Give substitutions for missing "
         "items, keep steps short and numbered, respect the diet, and never "
-        "add an allergen.\n"
+        "add an allergen. Reply in plain text only (no JSON), with a short title, ingredients, numbered steps and one tip.\n"
         f"User ingredients: {', '.join(ingredients)}\nDiet: {diet}\n"
         f"Servings: {servings}\nRetrieved recipe: {json.dumps(recipe)}\nAdapted recipe:")
     body = json.dumps({

@@ -103,3 +103,12 @@ manifest.yml      IBM Cloud deployment    .env.example IBM credentials template
 Photo-based ingredient detection, expiry-date "use-first" reminders,
 voice cooking mode, larger recipe corpus with vector embeddings
 (watsonx.ai embeddings + a vector store), and regional-language UI.
+
+## IBM Granite — verified connected ✅
+
+Verified on 2026-12-13 via the **Test IBM Granite connection** GitHub Actions workflow:
+`generation_mode: ibm-granite-watsonx`, model `ibm/granite-4-h-small`, region Dallas (us-south),
+Lite/free plan only. The watsonx deployment space `recipe-preparation-agent-space` is bound to the
+Lite Runtime `recipe-preparation-agent-runtime`; credentials live only in GitHub secrets
+(`IBM_API_KEY`, `WATSONX_PROJECT_ID`) and variables (`WATSONX_URL`, `GRANITE_MODEL`, `WATSONX_SPACE_ID`).
+The public GitHub Pages demo remains browser-only and contains no keys.
